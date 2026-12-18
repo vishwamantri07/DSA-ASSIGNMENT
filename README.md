@@ -1,4 +1,4 @@
-# Data Structures and Algorithms Assignment
+# Data Structures Assignment
 
 **Name:** Vishwa Mahesh Mantri  
 **USN:** 4BD25CS213  
@@ -12,4 +12,4 @@
 4. Binary Search Tree
 5. Sliding Window
 
-This repository contains solutions to 15 Data Structures and Algorithms problems.
+This repository contains solutions to 15 Data Structures problems.
