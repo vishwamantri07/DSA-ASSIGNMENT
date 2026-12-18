@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Data Structures and Algorithms Assignment
 
 **Name:** Vishwa Mahesh Mantri  
@@ -12,3 +13,6 @@
 5. Sliding Window
 
 This repository contains solutions to 15 Data Structures and Algorithms problems.
+=======
+# DSA-ASSIGNMENT
+>>>>>>> 84a410ec30204e4cf84debb1cf3946a527b9a904
